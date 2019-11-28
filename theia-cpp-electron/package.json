@@ -27,8 +27,8 @@
     }
   },
   "scripts": {
-    "build": "yarn theia rebuild:electron; yarn theia build",
-    "start": "yarn theia start"
+    "build": "node init && yarn theia rebuild:electron; yarn theia build",
+    "start": "node init && yarn theia start"
   },
   "dependencies": {
     "@theia/callhierarchy": "latest",
